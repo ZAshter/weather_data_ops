@@ -13,25 +13,25 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 2.42,
-    "feels_like": 2.42,
+    "temp": 3.54,
+    "feels_like": 3.54,
     "temp_min": 2.18,
-    "temp_max": 3.47,
+    "temp_max": 4.2,
     "pressure": 1015,
-    "humidity": 82,
+    "humidity": 83,
     "sea_level": 1015,
-    "grnd_level": 996
+    "grnd_level": 995
   },
-  "visibility": 9806,
+  "visibility": 1497,
   "wind": {
-    "speed": 0.97,
-    "deg": 111,
-    "gust": 1.99
+    "speed": 1.14,
+    "deg": 132,
+    "gust": 2.78
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1798156300,
+  "dt": 1798171052,
   "sys": {
     "type": 2,
     "id": 2094972,
@@ -43,5 +43,5 @@
   "id": 3143244,
   "name": "Oslo",
   "cod": 200,
-  "_last_updated_utc": "2026-12-24T23:51:40.350Z"
+  "_last_updated_utc": "2026-12-25T04:03:10.261Z"
 }
