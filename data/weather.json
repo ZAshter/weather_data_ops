@@ -5,36 +5,33 @@
   },
   "weather": [
     {
-      "id": 600,
-      "main": "Snow",
-      "description": "light snow",
-      "icon": "13n"
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
     "temp": 0.86,
-    "feels_like": 0.86,
+    "feels_like": -1.13,
     "temp_min": 0.86,
     "temp_max": 1.25,
     "pressure": 985,
-    "humidity": 96,
+    "humidity": 97,
     "sea_level": 985,
-    "grnd_level": 966
+    "grnd_level": 967
   },
-  "visibility": 10000,
+  "visibility": 8881,
   "wind": {
-    "speed": 0.92,
-    "deg": 94,
-    "gust": 2.13
-  },
-  "snow": {
-    "1h": 0.1
+    "speed": 1.75,
+    "deg": 44,
+    "gust": 3.41
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1798779098,
+  "dt": 1798812802,
   "sys": {
     "type": 2,
     "id": 2094972,
@@ -46,5 +43,5 @@
   "id": 3143244,
   "name": "Oslo",
   "cod": 200,
-  "_last_updated_utc": "2027-01-01T04:51:38.597Z"
+  "_last_updated_utc": "2027-01-01T14:17:30.089Z"
 }
